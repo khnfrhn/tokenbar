@@ -16,6 +16,18 @@ If you're vibe-coding with Claude Code, Cursor, or other AI tools, you need to k
 
 CodexBar solves this beautifully on macOS. **TokenBar brings it to Windows.**
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/main-light.png" width="280" alt="Main view (light)">
+  <img src="screenshots/main-dark.png" width="280" alt="Main view (dark)">
+</p>
+
+<p align="center">
+  <img src="screenshots/settings-light.png" width="280" alt="Settings (light)">
+  <img src="screenshots/settings-dark.png" width="280" alt="Settings (dark)">
+</p>
+
 ## Supported Providers
 
 | Provider | Status | What's Tracked |
